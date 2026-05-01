@@ -1,0 +1,7 @@
+opencv-python
+mediapipe
+pyautogui
+pycaw
+comtypes
+pynput
+numpy
